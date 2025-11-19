@@ -1,0 +1,11 @@
+/* Tailwind is handled via CDN in index.html for this environment */
+
+body {
+  font-family: 'Cairo', sans-serif;
+  background-color: #f8fafc;
+}
+
+/* Smooth scrolling */
+html {
+  scroll-behavior: smooth;
+}
